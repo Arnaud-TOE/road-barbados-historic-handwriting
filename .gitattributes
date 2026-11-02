@@ -1,0 +1,3 @@
+# The package targets Linux and the README documents MD5 checksums of the CSV files:
+# store every file byte for byte, with no end-of-line conversion on any platform.
+* -text

@@ -1,0 +1,26 @@
+{
+ "model_id": "Qwen/Qwen3.8-27B",
+ "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+ "dtype": "bfloat16",
+ "adapter_dir": "$MODELS_DIR/q27",
+ "splits": [
+  "test"
+ ],
+ "num_beams": 3,
+ "num_return": 3,
+ "batch_size": 2,
+ "max_new_tokens": 96,
+ "views": [
+  {
+   "name": "px200k",
+   "pixel_budget": 200000,
+   "preprocess": "raw"
+  }
+ ],
+ "max_w": 2048,
+ "max_h": 320,
+ "single_gpu": true,
+ "load_4bit": true,
+ "ctc_fusion": 0.0,
+ "out_dir": "outputs/predictions/q27"
+}

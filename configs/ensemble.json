@@ -1,0 +1,36 @@
+{
+  "_comment": "Ensemble of the final submission (sub14). members: Test prediction file of each recogniser inside a predictions directory (outputs/predictions or outputs/competition_predictions), its use in the selectable pool (none | top1 | nbest) and its vote weight in the MBR risk (0 = no vote). The order of the voters matters only for floating-point summation and is kept as in the competition run.",
+  "lambda_ctc": 0.0075,
+  "nbest_weight": 0.3,
+  "max_edits": 6,
+  "torch_threads": 4,
+  "ctc_judge": "$MODELS_DIR/ppocr/model_final.safetensors",
+  "members": [
+    {"name": "fin_e2", "dir": "fin_e2", "file": "cands_test.csv",         "pool": "nbest", "vote": 1},
+    {"name": "fin_e4", "dir": "fin_e4", "file": "cands_test.csv",         "pool": "top1",  "vote": 1},
+    {"name": "e5",     "dir": "e5",     "file": "test_preds.csv",         "pool": "top1",  "vote": 1},
+    {"name": "e6",     "dir": "e6",     "file": "test_preds.csv",         "pool": "top1",  "vote": 1},
+    {"name": "fin_9b", "dir": "fin_9b", "file": "cands_test.csv",         "pool": "nbest", "vote": 2},
+    {"name": "e3",     "dir": "e3",     "file": "cands_test_px400k.csv",  "pool": "top1",  "vote": 1},
+    {"name": "ppocr",  "dir": "ppocr",  "file": "test_preds.csv",         "pool": "none",  "vote": 4},
+    {"name": "sm4b",   "dir": "sm4b",   "file": "cands_test_px200k.csv",  "pool": "nbest", "vote": 1.5},
+    {"name": "q27",    "dir": "q27",    "file": "cands_test_px200k.csv",  "pool": "nbest", "vote": 1.5},
+    {"name": "q27e0",  "dir": "q27e0",  "file": "cands_test_px200k.csv",  "pool": "top1",  "vote": 1.5},
+    {"name": "q3vl",   "dir": "q3vl",   "file": "cands_test.csv",         "pool": "nbest", "vote": 1},
+    {"name": "q25vl",  "dir": "q25vl",  "file": "cands_test.csv",         "pool": "nbest", "vote": 1},
+    {"name": "qvl",    "dir": "qvl",    "file": "cands_test.csv",         "pool": "nbest", "vote": 0},
+    {"name": "e2x3",   "dir": "e2x3",   "file": "cands_test.csv",         "pool": "nbest", "vote": 0}
+  ],
+  "near_tie": {
+    "_comment": "C5 rule chosen on fold 0: switch to the runner-up when its objective is within delta of the best and at least min_votes of the joint decoders read it.",
+    "delta": 0.05,
+    "min_votes": 3,
+    "joint_decoders": [
+      {"name": "joint_sm4b",  "dir": "joint_sm4b",  "file": "cands_test_px200k.csv"},
+      {"name": "joint_q3vl",  "dir": "joint_q3vl",  "file": "cands_test_px200k.csv"},
+      {"name": "joint_q25vl", "dir": "joint_q25vl", "file": "cands_test_px200k.csv"},
+      {"name": "joint_q27",   "dir": "joint_q27",   "file": "cands_test_px200k.csv"},
+      {"name": "joint_q27e0", "dir": "joint_q27e0", "file": "cands_test_px200k.csv"}
+    ]
+  }
+}

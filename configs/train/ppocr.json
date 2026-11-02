@@ -1,0 +1,15 @@
+{
+ "variant_url": "https://zenodo.org/api/records/21788410/files/medium.safetensors/content",
+ "val_fold": 0,
+ "device": "cuda:0",
+ "epochs": 12,
+ "batch_size": 4,
+ "augment": true,
+ "seed": 42,
+ "workers": 4,
+ "resize": "new",
+ "extra_train_args": [],
+ "max_train": 0,
+ "work_dir": "",
+ "out_dir": "outputs/train/ppocr"
+}

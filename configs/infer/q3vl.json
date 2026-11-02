@@ -1,0 +1,23 @@
+{
+ "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+ "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+ "dtype": "bfloat16",
+ "epochs": 0,
+ "init_adapter": "$MODELS_DIR/q3vl",
+ "val_fold": -1,
+ "pixel_budget": 200000,
+ "max_w": 2048,
+ "max_h": 320,
+ "preprocess": "raw",
+ "vision_full_ft": false,
+ "num_beams": 1,
+ "max_new_tokens": 96,
+ "predict_test": true,
+ "final_nbest": true,
+ "nbest_beams": 3,
+ "nbest_bs": 4,
+ "pred_bs": 8,
+ "seed": 42,
+ "single_gpu": true,
+ "out_dir": "outputs/predictions/q3vl"
+}

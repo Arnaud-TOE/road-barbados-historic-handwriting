@@ -1,0 +1,23 @@
+{
+ "model_id": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "dtype": "float16",
+ "epochs": 0,
+ "init_adapter": "$MODELS_DIR/e5",
+ "val_fold": -1,
+ "pixel_budget": 200000,
+ "max_w": 2048,
+ "max_h": 320,
+ "preprocess": "flatten_gray_contrast",
+ "vision_full_ft": false,
+ "num_beams": 1,
+ "max_new_tokens": 96,
+ "predict_test": true,
+ "final_nbest": false,
+ "nbest_beams": 3,
+ "nbest_bs": 4,
+ "pred_bs": 16,
+ "seed": 42,
+ "single_gpu": true,
+ "out_dir": "outputs/predictions/e5"
+}

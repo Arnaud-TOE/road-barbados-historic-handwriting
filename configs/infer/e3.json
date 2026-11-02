@@ -1,0 +1,26 @@
+{
+ "model_id": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "dtype": "float16",
+ "adapter_dir": "$MODELS_DIR/e3",
+ "splits": [
+  "test"
+ ],
+ "num_beams": 3,
+ "num_return": 3,
+ "batch_size": 4,
+ "max_new_tokens": 96,
+ "views": [
+  {
+   "name": "px400k",
+   "pixel_budget": 400000,
+   "preprocess": "raw"
+  }
+ ],
+ "max_w": 2048,
+ "max_h": 400,
+ "single_gpu": true,
+ "load_4bit": false,
+ "ctc_fusion": 0.0,
+ "out_dir": "outputs/predictions/e3"
+}

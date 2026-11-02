@@ -1,0 +1,25 @@
+# ---- competition data (not redistributed: download it from the challenge page into data/) ----
+data/*
+!data/.gitkeep
+
+# ---- model weights (5.43 GB, fetched by download_weights.sh from the public Drive folder) ----
+models/
+models_trained/
+*.safetensors
+*.tar
+*.pt
+
+# ---- run artefacts: everything under outputs/ except the shipped competition predictions ----
+outputs/*
+!outputs/competition_predictions/
+
+# ---- Python environments created by install.sh ----
+.venv_vlm/
+.venv_ppocr/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---- misc ----
+.DS_Store
+Thumbs.db
