@@ -1,6 +1,6 @@
 # R.O.A.D. Barbados Historic Handwriting Challenge — code package of team Arnaud_TOE
 
-Line-level handwritten text recognition (HTR) of 17th–19th century Barbadian records. Twelve vision-language models
+Line-level handwritten text recognition (HTR) of 17th–19th century Barbadian records. Thirteen vision-language models
 (VLMs) fine-tuned with LoRA and one CTC recogniser (PP-OCRv6) read every Test line. A metric-aware selection then
 combines their outputs: minimum-Bayes-risk (MBR) voting, a CTC likelihood term, a word-level search, and a final
 near-tie rule.
