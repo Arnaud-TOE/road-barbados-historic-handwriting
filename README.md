@@ -7,7 +7,7 @@ near-tie rule.
 
 | Submission reproduced by this package | File | Public LB | Private LB |
 |---|---|---|---|
-| sub14 (the submission scored on the private leaderboard, 8th place among 612 participants) | `docs/scored_submission/sub14_tie_joint_neartie.csv` (MD5 `fa2be01c9fefec30e19d4dfa940f1ea9`) | **0.931198346** | **0.927477219** |
+| sub14 (the submission scored on the private leaderboard, 8th place among 619 participants) | `docs/scored_submission/sub14_tie_joint_neartie.csv` (MD5 `fa2be01c9fefec30e19d4dfa940f1ea9`) | **0.931198346** | **0.927477219** |
 
 ```bash
 bash install.sh                                   # 1. environments (uv, Python 3.12), checks
